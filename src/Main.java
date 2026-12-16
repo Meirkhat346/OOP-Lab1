@@ -14,10 +14,7 @@ public class Main {
 
         dish.printReport();
 
-        for (int i = 1; i <= 10; i++) {
-            if (i == 5) {
-                System.out.println("No more food!");
-            }
+        for (int i = 1; i <= 8; i++) {
             // food only in the first 4 ticks
             if (i <= 4) {
                 dish.feedAll(10);

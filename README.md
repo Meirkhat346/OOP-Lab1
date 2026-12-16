@@ -4,14 +4,11 @@ Author: Meirkhat Medilkhan
 
 ## 1. What the program does
 
-This program is a small model of a Petri dish with microbes.
-A microbe can eat, spend energy, divide and die.
-The dish keeps microbes in an array and moves time forward one tick at a time.
-Wrong values are replaced or rejected, so the program does not crash.
+This program simulates microbes in a Petri dish.
+A microbe eats, spends energy, divides and dies.
+The dish moves time forward one tick at a time.
 
 ## 2. How to compile and run
-
-You need Java 17 or newer. Run these commands in the project folder:
 
 ```
 javac -d out src/*.java
@@ -21,25 +18,11 @@ java -cp out PetriTests
 
 ## 3. Screenshots
 
-### Main output
+![Main output](docs/screenshots/main1.png)
 
-The beginning (invalid input, divisions and a death):
+![Main output, end](docs/screenshots/main2.png)
 
-![Main output, start](docs/screenshots/main1.png)
-
-The middle:
-
-![Main output, middle](docs/screenshots/main2.png)
-
-The end:
-
-![Main output, end](docs/screenshots/main3.png)
-
-### Tests
-
-![All tests pass](docs/screenshots/tests.png)
-
-### Class diagram
+![Tests](docs/screenshots/tests.png)
 
 ![Class diagram](docs/classes.png)
 
