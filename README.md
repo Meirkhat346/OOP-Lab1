@@ -48,3 +48,7 @@ So new microbes start only in the next tick.
 I wrote the fields but no constructor.
 IntelliJ showed a red error on `final String species`, because it had no value.
 I added a constructor and the error was gone.
+
+5. AI Use
+Cloude was helping me to understand and learn topics that i had problems with
+And summorise all ideas. Anyway, the code was fully written by my self
