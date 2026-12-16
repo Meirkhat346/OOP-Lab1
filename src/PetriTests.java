@@ -18,12 +18,12 @@ public class PetriTests {
         a.live();
         check("live takes metabolism from energy", a.getEnergy() == 67);
 
-        Microbe bob = new Microbe("Bob", "E.coli", 90, 1.0);
-        Microbe daughter = bob.divide();
+        Microbe zhalgas = new Microbe("Zhalgas", "E.coli", 90, 1.0);
+        Microbe daughter = zhalgas.divide();
         check("divide gives half energy to both",
-                bob.getEnergy() == 45 && daughter.getEnergy() == 45);
-        check("daughter has name Bob-g2 and generation 2",
-                daughter.getName().equals("Bob-g2") && daughter.getGeneration() == 2);
+                zhalgas.getEnergy() == 45 && daughter.getEnergy() == 45);
+        check("daughter has name Zhalgas-g2 and generation 2",
+                daughter.getName().equals("Zhalgas-g2") && daughter.getGeneration() == 2);
 
         // boundary cases
         Microbe b = new Microbe("B", "E.coli", 90, 1.0);
