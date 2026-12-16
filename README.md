@@ -30,20 +30,20 @@ java -cp out PetriTests
 
 ## 4. Questions
 
-**Why is there no setter for species, energy and generation?**
+Why is there no setter for species, energy and generation?
 
 Species does not change.
 Energy changes only when the microbe eats, lives or divides.
 Generation is set when a new microbe is born.
 With setters anyone could put a wrong number there.
 
-**Why does `tick()` save `before`?**
+Why does `tick()` save `before`?
 
 New microbes are added during the tick, so `count` gets bigger.
 `before` keeps the old number.
 So new microbes start only in the next tick.
 
-**One bug and how I fixed it**
+One bug and how I fixed it
 
 I wrote the fields but no constructor.
 IntelliJ showed a red error on `final String species`, because it had no value.
