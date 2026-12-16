@@ -65,9 +65,3 @@ a loop up to `count` would also divide the new daughters in the same tick.
 At the start I wrote only the fields of `Microbe`, and IntelliJ showed a red error on
 `private final String species`. A `final` field must get a value, but I had no constructor.
 I fixed it by writing a constructor that sets `species` in both parts of `if-else`.
-
-## 5. AI Assistance
-
-I used an AI assistant (Claude). It wrote the code, the tests, the class diagram and the draft of this README,
-took the screenshots, and explained Java and OOP ideas to me.
-I studied the code to understand it and to prepare for the defense.
