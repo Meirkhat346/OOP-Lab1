@@ -1,16 +1,16 @@
-# Petri Lab
+Petri Lab
 
 Meirkhat Medilkhan
 
-## 1. What the program does
+1. What the program does
 
-It is a program about microbes in a dish.
-Microbes eat, lose energy, divide and die.
-Time goes step by step. One step is one tick.
+it is a program about microbes in a dish
+Microbes eat and lose energy divide and die
+Time goes step by step one step is one tick
 
-## 2. How to run
+2. How to run
 
-You need Java 17 or newer.
+You need Java 17 or more newe
 
 ```
 javac -d out src/*.java
@@ -18,37 +18,29 @@ java -cp out Main
 java -cp out PetriTests
 ```
 
-## 3. Screenshots
+3. Screenshots
+![main.png](docs/screenshots/main.png)
+![main1.png](docs/screenshots/main1.png)
+![tests.png](docs/screenshots/tests.png)
+![classes.png](docs/screenshots/classes.png)
+4. Questions
 
-![Main](docs/screenshots/main1.png)
+why is there no setter for species energy and generation?
+Species does not change
+Energy changes only when the microbe eats lives
+or divides
+Generation is set when a new microbe is born
 
-![Main, end](docs/screenshots/main2.png)
-
-![Tests](docs/screenshots/tests.png)
-
-![Class diagram](docs/classes.png)
-
-## 4. Questions
-
-Why is there no setter for species, energy and generation?
-
-Species does not change.
-Energy changes only when the microbe eats, lives or divides.
-Generation is set when a new microbe is born.
-With setters anyone could put a wrong number there.
-
-Why does `tick()` save `before`?
-
-New microbes are added during the tick, so `count` gets bigger.
-`before` keeps the old number.
+Why does tick save before?
+New microbes are added during the tick, so count gets bigger.
+before keeps the old number.
 So new microbes start only in the next tick.
 
 One bug and how I fixed it
-
-I wrote the fields but no constructor.
-IntelliJ showed a red error on `final String species`, because it had no value.
-I added a constructor and the error was gone.
+I wroted the fields but no constructor
+IntelliJ showed a red error on final String species because it had no value and
+i added a constructor and the error was gone
 
 5. AI Use
-Cloude was helping me to understand and learn topics that i had problems with
-And summorise all ideas. Anyway, the code was fully written by my self
+Claude was helping me to understand and learn topics that i had problems with
+And summarise 
